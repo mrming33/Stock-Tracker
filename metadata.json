@@ -1,0 +1,5 @@
+{
+  "name": "MarketInsight - Stock Analysis Dashboard",
+  "description": "A comprehensive stock analysis tool that provides historical price trends, quarterly revenue, profit, and PE ratio insights for any given symbol using Gemini's advanced reasoning and grounding capabilities.",
+  "requestFramePermissions": []
+}
